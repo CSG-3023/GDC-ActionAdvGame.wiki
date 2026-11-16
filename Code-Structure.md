@@ -59,11 +59,8 @@ Reference the [Class Diagram](Class-Diagram) for a visual representation of clas
 
 ## Supporting Documentation
 
-- [System Architecture](System-Architecture)
+- [Technical Brief](Technical-Brief)
 - [Class Diagram](Class-Diagram)
-- [Objects & Entities](Objects-Entities)
-- [System Index](System-Index)
-- [Integration Notes](Integration-Notes)
 
 ---
 
