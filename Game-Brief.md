@@ -8,75 +8,71 @@
 
 ## Game Level Requirements
 
-Describe the playable experience that will be developed. Establish the scope of the game, including the number of levels, expected gameplay duration, primary objectives, and required player interactions.
+The prototype consists of **one interconnected playable level** designed around a short action-adventure experience that provides approximately **1–3 minutes of gameplay**.
 
-The game will:
+The level will:
 
-* **[Requirement 1]:** [Describe a required gameplay feature, mechanic, or player interaction.]
-* **[Requirement 2]:** [Describe a required gameplay feature, mechanic, or player interaction.]
-* **[Requirement 3]:** [Describe a required gameplay feature, mechanic, or player interaction.]
-* **[Requirement 4]:** [Describe a required gameplay feature, mechanic, or player interaction.]
-* **[Requirement 5]:** [Describe a required gameplay feature, mechanic, or player interaction.]
-* **[Requirement 6]:** [Describe required user interface elements, feedback, or information displayed to the player.]
-* **[Requirement 7]:** [Describe how the game tracks, saves, or manages relevant player progress or performance.]
-* **[Requirement 8]:** [Describe the conditions for completing, winning, or losing the game.]
-* **[Requirement 9]:** [Describe how the game communicates completion and transitions between gameplay states or scenes.]
-
-Requirements should describe observable gameplay features and expected behavior rather than implementation details alone. Include enough information to establish what the finished prototype must accomplish.
+- Introduce responsive player movement and camera controls appropriate for the game's perspective.
+- Establish a clear gameplay objective that encourages exploration, interaction, or engagement with the environment.
+- Feature **2–3 distinct gameplay areas, encounters, or challenges** that introduce, develop, and conclude the primary gameplay objective.
+- Include at **least two NPCs, enemies, or interactive objects** with distinct scripted behaviors. For example, an enemy that patrols and pursues the player, an NPC that provides information, or an interactive object that responds to player actions.
+- Incorporate at **least two distinct environmental interactions or gameplay mechanics** that contribute to level progression, such as collecting quest items, activating switches, unlocking doors, operating mechanisms, or solving environmental puzzles.
+- Provide a clear progression through the level, requiring the player to engage with its gameplay mechanics to complete the primary objective.
+- Display HUD feedback for relevant gameplay information, such as player health, collected items, or objective progress.
+- Establish a clear completion condition that transitions the player to an appropriate end state.
 
 ## Game Objects
 
-Identify the primary game objects, interactive elements, and supporting systems required to deliver the intended gameplay experience.
+The level will contain interactive objects and systems that support the core action-adventure gameplay loop.
 
 | Object Type | Purpose |
 |---|---|
-| **[Object / System 1]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
-| **[Object / System 2]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
-| **[Object / System 3]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
-| **[Object / System 4]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
-| **[Object / System 5]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
-| **[Object / System 6]** | [Describe its primary responsibility, behavior, and interactions with other objects or systems.] |
+| Player | Provides player movement, camera controls, interaction capabilities, and any additional abilities required by the gameplay. |
+| NPCs / Enemies | Provide characters with scripted behaviors, such as patrolling, pursuing the player, attacking, or responding to interactions. |
+| Interactive Objects | Allow the player to interact with environmental elements, such as switches, doors, collectibles, or puzzle objects. |
+| Spawned Objects | Support gameplay events through dynamically instantiated objects, such as enemies, projectiles, or pickups. |
+| Game Manager | Coordinates gameplay progression, manages game states, and communicates important state changes to other systems. |
+| UI / HUD Manager | Displays relevant player information, objective progress, gameplay feedback, and interface menus. |
 
-Specific objects, behaviors, and visual presentation may be adapted to support the game's premise, theme, and intended player experience, provided all required gameplay features and technical systems are implemented.
+Specific objects, behaviors, and visual presentation may be adapted to support the game's premise, theme, and intended player experience, provided all required mechanics and technical systems are implemented.
+
 
 ## Game Controls
 
-Describe how players interact with the game. Identify the input devices and controls required to perform the primary gameplay actions.
+The game will utilize the provided **Player Controller** framework using the **Unity New Input System**.
 
 | Action | Input |
 |---|---|
-| **[Action 1]** | [Keyboard / Mouse / Gamepad input] |
-| **[Action 2]** | [Keyboard / Mouse / Gamepad input] |
-| **[Action 3]** | [Keyboard / Mouse / Gamepad input] |
-| **[Action 4]** | [Keyboard / Mouse / Gamepad input] |
+| Move | **WASD** / **Arrow Keys** / **Left Stick** |
+| Fire Projectile | **Spacebar** / **Left Mouse Click** / **South Gamepad Button** |
+| Pause / Menu | **Escape** / **P** |
 
-Controls should be intuitive, consistent, and responsive. Describe any additional control requirements, restrictions, or expected behaviors that are important to the gameplay experience.
-
-## Game Flow
+Controls must feel immediate and responsive, with player movement constrained within the screen boundaries.
 
 ### Scene Flow
 
-Describe the scenes required for the game and how they contribute to the overall player experience.
+The project consists of three distinct scenes:
 
 | Scene | Purpose |
 |---|---|
-| **[Scene 1]** | [Describe the scene's purpose, functionality, and available player interactions.] |
-| **[Scene 2]** | [Describe the scene's purpose, functionality, and available player interactions.] |
-| **[Scene 3]** | [Describe the scene's purpose, functionality, and available player interactions.] |
+| **Main Menu** | Provides game start options, control instructions, and displays the current overall High Score. The Main Menu is provided as a package and must be included in the project. |
+| **Level 01** | Contains the 2-minute timed playable Action-Adventure gameplay. |
+| **End Scene** | Displays the final round score, saved High Score, whether a new High Score was set, the game outcome (Victory / Defeat), and options to restart or return to the Main Menu. |
 
-> [!NOTE]
-> Document any provided scenes, packages, frameworks, or other resources that must be incorporated into the project. Clearly identify any supplied components whose design or functionality falls outside the scope of the development requirements.
+> [!Note]
+> The **Main Menu** will be provided as a package. Its design and functionality are outside the scope of this Game Design Challenge.
+
 
 ### Gameplay Flow
 
 Describe the sequence of events and player interactions that make up the primary gameplay experience, from starting the game through completing or ending a play session.
 
-1. **[Stage 1]:** [Describe how the gameplay experience begins and what the player encounters.]
-2. **[Stage 2]:** [Describe the player's primary actions and interactions.]
-3. **[Stage 3]:** [Describe how the player progresses through the gameplay experience.]
-4. **[Stage 4]:** [Describe any additional challenges, interactions, or gameplay events.]
-5. **[Stage 5]:** [Describe how the player reaches the game's primary objective or completion conditions.]
-6. **[Stage 6]:** [Describe how the game resolves the experience, communicates the outcome, and transitions to the next state or scene.]
+1. **Explore:** The player navigates the environment, discovers new areas, searches for points of interest, and uncovers items, clues, or hidden paths.
+2.**Engage:** The player encounters enemies, hazards, or other challenges that require action, combat, evasion, or strategic decisions.
+3.**Interact:** The player communicates with NPCs and interacts with objects in the environment to gather information, collect items, activate mechanisms, or change the world.
+4.**Solve:** The player uses collected items, discovered clues, environmental elements, or acquired abilities to overcome puzzles and obstacles.
+5.**Progress:** The player uses their discoveries, interactions, and abilities to unlock new areas, overcome challenges, and advance toward the primary objective.
+6.**Complete:** The player achieves the primary objective, triggering the Game Manager to transition gameplay into the appropriate completion state and display the end screen.
 
 ---
 
