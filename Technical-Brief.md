@@ -138,8 +138,10 @@ The prototype must demonstrate the following gameplay systems and programming te
 | **Game Manager / Singleton**   | Manage game states, including Playing, Paused, and GameOver.                                           |
 | **Scene Management**           | Implement transitions between levels and menus using Unity's SceneManager.                             |
 | **Menus & UI**                 | Use UI Toolkit to implement a main menu, pause menu, and HUD.                                          |
-| **Action / Event Systems**     | Use the Observer pattern to manage interactions and state changes between game objects.                |
-| **Optimization & Performance** | Use efficient physics, object pooling, and update calls to maintain performance.                       |
+| **Reusable Components** | Create at least **two original, reusable components** that provide specific functionality and can be attached to different game objects.  |
+| **Behavioral Classes** | Create at least **two classes** that define gameplay entities and their behaviors, such as `Enemy`, `Projectile`, or `PlayerCharacter`. |
+| **Event-Driven Architecture** | Use C# delegates or events to communicate between the Game Manager and UI, reducing direct dependencies between systems. || **Optimization & Performance** | Use efficient physics, object pooling, and update calls to maintain performance.                       |
+|**Physics & Interaction**|	Use Rigidbody collisions, triggers, or raycasts to detect and handle interactions between the player and gameplay objects.|
 
 The required systems should work together to support the playable prototype. Focus on functional gameplay, clear organization, and reusable code rather than unnecessary complexity.
 
