@@ -8,9 +8,9 @@
 Provide a brief summary of the game and its defining characteristics. This information should give readers an immediate understanding of the project.
 
 * **Title:** [Game title]
-* **Genre / Style:** [Primary genre, subgenre, and overall game style]
-* **Platform(s):** [Target platforms and devices]
-* **Target Audience:** [Intended audience, including relevant age range and player characteristics]
+* **Genre / Style:** Action-Adventure
+* **Platform(s):** Web (Unity WebGL)
+* **Target Audience:** Ages 10–16 (middle school to early high school), who enjoy casual action and adventure games.
 
 ### Vision Statement
 
@@ -27,21 +27,16 @@ A razor statement should explain what makes the game distinctive and what player
 **[Optional: Include a short tagline or memorable phrase that reinforces the game's identity.]**
 
 ## Target Audience
+**Audience:** Players ages 10–16 (middle school to early high school) who enjoy action-adventure games that combine exploration, puzzles, exciting challenges, and progression.
 
-Identify the intended audience for the game and describe the types of players the experience is designed to engage.
+**Player Type:** Curious, adventurous, and mastery-oriented players who enjoy exploring unfamiliar environments, developing new abilities, solving problems, and overcoming challenges.
 
-* **Audience:** Describe the intended players, including relevant demographics, interests, and gaming preferences. Consider what types of games, experiences, or activities might appeal to this audience.
-* **Player Type:** Describe the characteristics, motivations, and behaviors of the players you want to attract. Consider what motivates them to play, what they enjoy, and what keeps them engaged.
+**Player Experience Goals (PX Goals):**
 
-### Player Experience Goals (PX Goals)
-
-Identify the primary experiences you want players to have while playing your game. These goals should describe how you want players to think, feel, and behave during gameplay.
-
-Include approximately 3–5 experience goals. For each goal, provide a short description explaining how the game will support or encourage that experience.
-
-* **[Experience Goal]:** [Describe the intended player experience and how the game will deliver it.]
-* **[Experience Goal]:** [Describe the intended player experience and how the game will deliver it.]
-* **[Experience Goal]:** [Describe the intended player experience and how the game will deliver it.]
+- **Mastery:** Provide challenging gameplay mechanics that reward practice, precision, and skill development.
+- **Achievement:** Establish meaningful objectives, progression milestones, and rewards that give players a sense of accomplishment as they advance.
+- **Curiosity:** Encourage players to investigate their surroundings through environmental storytelling, hidden clues, and unexplored areas that gradually reveal information.
+- **Exploration:** Create varied environments with hidden locations, secrets, and optional paths that reward players for discovering what lies beyond the main objectives.
 
 ## Core Game Concept
 
