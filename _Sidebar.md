@@ -7,8 +7,7 @@
 ## 2️⃣ Pre-production
 #### 🎮 Game Design
 - [Game Brief](Game-Brief)
-  - [Core Gameplay](Core-Gameplay)
-  - [Quest & Puzzle Design](Quest-Puzzle-Document)
+- [Quest & Puzzle Design](Quest-Puzzle-Document)
 
 ---
 
