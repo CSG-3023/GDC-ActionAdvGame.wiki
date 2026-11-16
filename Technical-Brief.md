@@ -142,29 +142,7 @@ The prototype must demonstrate the following gameplay systems and programming te
 | **Optimization & Performance** | Use efficient physics, object pooling, and update calls to maintain performance.                       |
 
 The required systems should work together to support the playable prototype. Focus on functional gameplay, clear organization, and reusable code rather than unnecessary complexity.
-### Programming & Architecture Requirements
 
-Identify any specific programming techniques, software architecture principles, or coding standards that must be demonstrated.
-
-| Requirement | Description |
-|---|---|
-| **[Programming Technique]** | [Describe the technique and how it should be demonstrated in the project.] |
-| **[Architecture Principle]** | [Describe the expected architecture, organization, or separation of responsibilities.] |
-| **[Reusable Components]** | [Specify any requirements for creating reusable components, classes, or systems.] |
-| **[Communication / Events]** | [Describe how different systems should communicate and exchange information.] |
-| **[Additional Requirement]** | [Describe any other required programming or implementation technique.] |
-
----
-
-## Technical References & Resources
-
-Document useful technical references, tutorials, API documentation, repositories, and other resources that support the development of the project.
-
-- **[Resource Name]:** [Describe its relevance and provide a link.]
-- **[Resource Name]:** [Describe its relevance and provide a link.]
-- **[Resource Name]:** [Describe its relevance and provide a link.]
-
----
 
 > [!NOTE]
 > **Technical Brief Guidelines**
