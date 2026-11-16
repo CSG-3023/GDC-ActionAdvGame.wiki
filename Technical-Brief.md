@@ -154,21 +154,6 @@ Identify any specific programming techniques, software architecture principles, 
 | **[Communication / Events]** | [Describe how different systems should communicate and exchange information.] |
 | **[Additional Requirement]** | [Describe any other required programming or implementation technique.] |
 
-### Technical Constraints & Considerations
-
-Document any additional technical limitations, implementation expectations, or constraints that the development team must follow.
-
-Examples include:
-
-- Required frameworks, packages, or APIs.
-- Restrictions on third-party assets or plugins.
-- Required data storage or persistence methods.
-- Specific physics, animation, or rendering techniques.
-- Scene organization and project architecture.
-- Networking, multiplayer, or platform-specific requirements.
-
-**[Describe the technical constraints and considerations specific to this project.]**
-
 ---
 
 ## Technical References & Resources
