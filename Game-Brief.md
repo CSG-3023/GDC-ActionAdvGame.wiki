@@ -68,11 +68,11 @@ The project consists of three distinct scenes:
 Describe the sequence of events and player interactions that make up the primary gameplay experience, from starting the game through completing or ending a play session.
 
 1. **Explore:** The player navigates the environment, discovers new areas, searches for points of interest, and uncovers items, clues, or hidden paths.
-2.**Engage:** The player encounters enemies, hazards, or other challenges that require action, combat, evasion, or strategic decisions.
-3.**Interact:** The player communicates with NPCs and interacts with objects in the environment to gather information, collect items, activate mechanisms, or change the world.
-4.**Solve:** The player uses collected items, discovered clues, environmental elements, or acquired abilities to overcome puzzles and obstacles.
-5.**Progress:** The player uses their discoveries, interactions, and abilities to unlock new areas, overcome challenges, and advance toward the primary objective.
-6.**Complete:** The player achieves the primary objective, triggering the Game Manager to transition gameplay into the appropriate completion state and display the end screen.
+2. **Engage:** The player encounters enemies, hazards, or other challenges that require action, combat, evasion, or strategic decisions.
+3. **Interact:** The player communicates with NPCs and interacts with objects in the environment to gather information, collect items, activate mechanisms, or change the world.
+4. **Solve:** The player uses collected items, discovered clues, environmental elements, or acquired abilities to overcome puzzles and obstacles.
+5. **Progress:** The player uses their discoveries, interactions, and abilities to unlock new areas, overcome challenges, and advance toward the primary objective.
+6. **Complete:** The player achieves the primary objective, triggering the Game Manager to transition gameplay into the appropriate completion state and display the end screen.
 
 ---
 
