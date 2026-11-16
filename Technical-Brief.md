@@ -15,12 +15,12 @@ The game should be developed using the tools, standards, and technical requireme
 
 Use the following tools and technologies to develop, test, and manage the project.
 
-- **Unity [Version]:** Game engine
-- **[Rendering Pipeline]:** Rendering pipeline
+- **Unity 6.3.27f2:** Game engine
+- **Universal Render Pipeline (URP):** Rendering pipeline
 - **C#:** Gameplay programming and reusable components
-- **Git / GitHub:** Version control and project collaboration
+- **Git:** Version control and project collaboration
 - **Visual Studio or JetBrains Rider:** Scripting and debugging
-- **[Additional Tools]:** [Describe any additional required or recommended development tools.]
+- **Blender (Optional):** Custom 3D asset creation
 
 ---
 
@@ -28,7 +28,16 @@ Use the following tools and technologies to develop, test, and manage the projec
 
 The project requires specific software, packages, libraries, frameworks, and other resources to support development and implementation.
 
-Refer to the **[Dependencies & Integration](Dependencies-Integration)** page for the complete list of required dependencies, version information, installation instructions, configuration requirements, and integration considerations.
+### Development Requirements
+- Unity Hub and the required Unity Editor version
+- Git client (GitHub Desktop recommended)
+- Visual Studio or JetBrains Rider
+- Modern desktop web browser for testing the WebGL build
+
+### Unity Packages & Provided Resources
+
+- **Unity New Input System:** Required for player input.
+- **[Simple Hierarchy Folders](https://github.com/ProfessorAkram/SimpleUnityHierarchyFolder):** Use to organize assets, prefabs, and scripts in the Unity Hierarchy.
 
 The development team is responsible for ensuring that all required dependencies are installed and configured correctly.
 
@@ -118,14 +127,21 @@ These requirements should support the gameplay features established in the **[Ga
 
 ### Required Technical Systems
 
-| System | Requirement |
-|---|---|
-| **[System 1]** | [Describe the required functionality, expected behavior, and any implementation constraints.] |
-| **[System 2]** | [Describe the required functionality, expected behavior, and any implementation constraints.] |
-| **[System 3]** | [Describe the required functionality, expected behavior, and any implementation constraints.] |
-| **[System 4]** | [Describe the required functionality, expected behavior, and any implementation constraints.] |
-| **[System 5]** | [Describe the required functionality, expected behavior, and any implementation constraints.] |
+The prototype must demonstrate the following gameplay systems and programming techniques.
 
+| System | Requirement |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------ |
+| **Player Controller**          | Implement scripted player controls using Unity's New Input System.                                     |
+| **NPCs / Interactive Objects** | Include at least one type of NPC, enemy, or interactive element with behavior.                         |
+| **Object Spawning**            | Instantiate objects dynamically using scripts.                                                         |
+| **Object Pooling**             | Implement object pooling for repeated objects such as projectiles, pickups, or other reusable objects. |
+| **Game Manager / Singleton**   | Manage game states, including Playing, Paused, and GameOver.                                           |
+| **Scene Management**           | Implement transitions between levels and menus using Unity's SceneManager.                             |
+| **Menus & UI**                 | Use UI Toolkit to implement a main menu, pause menu, and HUD.                                          |
+| **Action / Event Systems**     | Use the Observer pattern to manage interactions and state changes between game objects.                |
+| **Optimization & Performance** | Use efficient physics, object pooling, and update calls to maintain performance.                       |
+
+The required systems should work together to support the playable prototype. Focus on functional gameplay, clear organization, and reusable code rather than unnecessary complexity.
 ### Programming & Architecture Requirements
 
 Identify any specific programming techniques, software architecture principles, or coding standards that must be demonstrated.
